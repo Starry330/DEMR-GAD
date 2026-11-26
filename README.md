@@ -28,3 +28,21 @@ The diffusion-enhanced representations are compared with their corresponding enc
 | **DEMR-GAD (Ours)** | **97.28** | **98.87** | **97.82** | **94.35** | **59.01** | **59.04** | **84.40** |
 
 Compared with the GADMR backbone, **DEMR-GAD improves average ROC-AUC by 4.04 percentage points** across the six datasets.
+
+## Requirements
+
+- We experiment on CUDA 11.6 and torch 1.12.0
+- Set up a new conda env and install necessary packages
+
+```bash
+conda create -n gadmr python=3.7
+pip install -r requirements.txt
+```
+
+## How to use
+
+You can modify the parameter settings in main.py, then run it directly.
+
+```bash
+python main.py
+```
